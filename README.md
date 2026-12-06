@@ -68,6 +68,28 @@ Hi, I'm Saniya Mirza! 👋
 - Artificial Intelligence
 - Machine Learning
 - Data Science
+
+  🎓 Education
+
+🏛️ Bachelor of Science in Information Technology (B.Sc. IT)
+
+- University: LJ University
+- Location: Ahmedabad, Gujarat, India
+- Duration: August 2024 – Present
+- Status: Currently Pursuing
+
+📚 Higher Secondary Certificate (HSC)
+
+- School: New Meghdoot Vidhya Vihar, Ahmedabad
+- Year: 2024
+- Percentage: 84%
+
+📖 Secondary School Certificate (SSC)
+
+- School: Aashish Vidyalaya, Ahmedabad
+- Year: 2022
+- Percentage: 74%
+
 🚀 Projects
 
 - ✈️ Northwind Airways – Passenger Dissatisfaction Prediction
